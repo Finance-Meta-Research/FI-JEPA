@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "kind": "SAVED_EVIDENCE_READER_AND_CANONICAL_TABLE_VERIFICATION",
+  "source_repository": "https://github.com/Finance-Meta-Research/FI-JEPA",
+  "source_commit": "18fec4000e84b28454d6d4435d03d514db8e3efe",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "interpreter": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "commands": [
+    {
+      "name": "saved_evidence_gate",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "scripts/check_paper_evidence_gate.py",
+        "--artifact",
+        "experiments/paper_results.json"
+      ],
+      "cwd": "/workspace/scratch/410f57c78a61/repos/FI-JEPA",
+      "started_utc": "2026-11-19T10:29:53Z",
+      "exit_code": 0,
+      "wall_seconds": 0.477093,
+      "timeout_seconds": 60,
+      "timed_out": false,
+      "log": "saved_evidence_gate.log"
+    },
+    {
+      "name": "reader_tests",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_paper_evidence_gate.py",
+        "-v"
+      ],
+      "cwd": "/workspace/scratch/410f57c78a61/repos/FI-JEPA",
+      "started_utc": "2026-11-19T10:29:53Z",
+      "exit_code": 0,
+      "wall_seconds": 3.454901,
+      "timeout_seconds": 60,
+      "timed_out": false,
+      "log": "reader_tests.log"
+    },
+    {
+      "name": "canonical_table_generation",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "scripts/make_canonical_paper_assets.py",
+        "--artifact",
+        "experiments/paper_results.json",
+        "--tex",
+        "/workspace/scratch/410f57c78a61/outputs/olympus_20261119/fijepa_verification/canonical_results_table.tex",
+        "--md",
+        "/workspace/scratch/410f57c78a61/outputs/olympus_20261119/fijepa_verification/canonical_results_summary.md"
+      ],
+      "cwd": "/workspace/scratch/410f57c78a61/repos/FI-JEPA",
+      "started_utc": "2026-11-19T10:29:57Z",
+      "exit_code": 0,
+      "wall_seconds": 0.477521,
+      "timeout_seconds": 60,
+      "timed_out": false,
+      "log": "canonical_table_generation.log"
+    }
+  ],
+  "tracked_inputs_before": {
+    "experiments/paper_results.json": {
+      "sha256": "525fe5f141bba765b3346c1aca3b327303703e5f98142b0f25d664211e10f7c8",
+      "bytes": 336641
+    },
+    "scripts/check_paper_evidence_gate.py": {
+      "sha256": "07c1bce8c5c66cfccdecf0809c5659970314893ae9d388166b49502d0aa0457e",
+      "bytes": 10726
+    },
+    "scripts/make_canonical_paper_assets.py": {
+      "sha256": "81dbef7660f10be9057ba653cd481672bf9bcd7b079f292f88aa400929639723",
+      "bytes": 7066
+    },
+    "tests/test_paper_evidence_gate.py": {
+      "sha256": "aa5622d06805034b6f43928dbea6d1fbcee80f77b6d8605c6ac820b5f78c6a5b",
+      "bytes": 10767
+    },
+    "paper/main.tex": {
+      "sha256": "c4738a88025f54bebdcb0d7764aa5ada660987edee422789cbe88559352ee1ce",
+      "bytes": 16132
+    },
+    "paper/arxivrefined.sty": {
+      "sha256": "29c00a3c3089d48542a00bf144f1475981e63996003ed832dc0d5071c5ecb493",
+      "bytes": 6741
+    },
+    "paper/main.pdf": {
+      "sha256": "cff71c409dfe93f847183a529ccc156960c3321fff58d818868277d5978309e9",
+      "bytes": 134327
+    },
+    "paper/generated/canonical_results_table.tex": {
+      "sha256": "465d6722d137ea06f37b3e82ff0abdb0bd95047334cd66f83c5eb0d54c0a4edf",
+      "bytes": 2135
+    },
+    "paper/generated/canonical_results_summary.md": {
+      "sha256": "6d4d3dc41af182b747d59458e8a47f83b90dd6e3573a01483f1ffc70938e5d8b",
+      "bytes": 3243
+    },
+    "experiments/PAPER_RUN_RECEIPT.txt": {
+      "sha256": "a38409b6b5768da87322c941b6cff110687f54aa17c0ebe638f87744191c2d95",
+      "bytes": 393
+    },
+    "paper/PREPRINT_RECEIPT.txt": {
+      "sha256": "72299ff8de159678ef6346599d8a8233157b85e15189503f77ad0ef06ebff559",
+      "bytes": 417
+    }
+  },
+  "tracked_inputs_after": {
+    "experiments/paper_results.json": {
+      "sha256": "525fe5f141bba765b3346c1aca3b327303703e5f98142b0f25d664211e10f7c8",
+      "bytes": 336641
+    },
+    "scripts/check_paper_evidence_gate.py": {
+      "sha256": "07c1bce8c5c66cfccdecf0809c5659970314893ae9d388166b49502d0aa0457e",
+      "bytes": 10726
+    },
+    "scripts/make_canonical_paper_assets.py": {
+      "sha256": "81dbef7660f10be9057ba653cd481672bf9bcd7b079f292f88aa400929639723",
+      "bytes": 7066
+    },
+    "tests/test_paper_evidence_gate.py": {
+      "sha256": "aa5622d06805034b6f43928dbea6d1fbcee80f77b6d8605c6ac820b5f78c6a5b",
+      "bytes": 10767
+    },
+    "paper/main.tex": {
+      "sha256": "c4738a88025f54bebdcb0d7764aa5ada660987edee422789cbe88559352ee1ce",
+      "bytes": 16132
+    },
+    "paper/arxivrefined.sty": {
+      "sha256": "29c00a3c3089d48542a00bf144f1475981e63996003ed832dc0d5071c5ecb493",
+      "bytes": 6741
+    },
+    "paper/main.pdf": {
+      "sha256": "cff71c409dfe93f847183a529ccc156960c3321fff58d818868277d5978309e9",
+      "bytes": 134327
+    },
+    "paper/generated/canonical_results_table.tex": {
+      "sha256": "465d6722d137ea06f37b3e82ff0abdb0bd95047334cd66f83c5eb0d54c0a4edf",
+      "bytes": 2135
+    },
+    "paper/generated/canonical_results_summary.md": {
+      "sha256": "6d4d3dc41af182b747d59458e8a47f83b90dd6e3573a01483f1ffc70938e5d8b",
+      "bytes": 3243
+    },
+    "experiments/PAPER_RUN_RECEIPT.txt": {
+      "sha256": "a38409b6b5768da87322c941b6cff110687f54aa17c0ebe638f87744191c2d95",
+      "bytes": 393
+    },
+    "paper/PREPRINT_RECEIPT.txt": {
+      "sha256": "72299ff8de159678ef6346599d8a8233157b85e15189503f77ad0ef06ebff559",
+      "bytes": 417
+    }
+  },
+  "tracked_inputs_unchanged": true,
+  "generated_comparisons": {
+    "canonical_results_table.tex": {
+      "matches_tracked_bytes": true,
+      "sha256": "465d6722d137ea06f37b3e82ff0abdb0bd95047334cd66f83c5eb0d54c0a4edf"
+    },
+    "canonical_results_summary.md": {
+      "matches_tracked_bytes": true,
+      "sha256": "6d4d3dc41af182b747d59458e8a47f83b90dd6e3573a01483f1ffc70938e5d8b"
+    }
+  },
+  "git_status_after": "",
+  "scope": {
+    "scientific_runs": 0,
+    "model_training": false,
+    "model_inference": false,
+    "protected_evaluation": false,
+    "paid_compute": false,
+    "publication_readiness_claim": false
+  },
+  "scientific_disposition": "NEGATIVE / BOUNDARY; v1 CLOSED"
+}

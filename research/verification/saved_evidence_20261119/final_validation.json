@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "source_parent": "18fec4000e84b28454d6d4435d03d514db8e3efe",
+  "checks": {
+    "existing_history_preserved": true,
+    "all_existing_development_revisions_preserved": true,
+    "historical_verification_receipts_preserved": true,
+    "required_read_links_exist": true,
+    "reviewed_source_hashes_unchanged": {
+      "experiments/paper_results.json": true,
+      "scripts/check_paper_evidence_gate.py": true,
+      "scripts/make_canonical_paper_assets.py": true,
+      "tests/test_paper_evidence_gate.py": true,
+      "paper/main.tex": true,
+      "paper/arxivrefined.sty": true,
+      "paper/main.pdf": true,
+      "paper/generated/canonical_results_table.tex": true,
+      "paper/generated/canonical_results_summary.md": true,
+      "experiments/PAPER_RUN_RECEIPT.txt": true,
+      "paper/PREPRINT_RECEIPT.txt": true
+    },
+    "protected_source_and_evidence_git_diff_empty": true,
+    "json_records_parse": true
+  },
+  "new_work_scope": "Documentation, additive saved-evidence review, exact local command logs, newly compiled PDF and source-bound receipts only.",
+  "rerun_policy": "No extra model or scientific tests for documentation and receipts; the eleven actual reader tests are recorded in verification_receipt.json."
+}

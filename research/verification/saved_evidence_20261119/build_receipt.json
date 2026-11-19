@@ -1,0 +1,31 @@
+{
+  "recorded_at_utc": "2026-11-19T10:40:34.096906+00:00",
+  "status": "COMPILED_AND_RENDERED_PAGES_VISUALLY_REVIEWED",
+  "source_identity": "18fec4000e84b28454d6d4435d03d514db8e3efe",
+  "source_files_sha256": {
+    "main.tex": "c4738a88025f54bebdcb0d7764aa5ada660987edee422789cbe88559352ee1ce",
+    "arxivrefined.sty": "29c00a3c3089d48542a00bf144f1475981e63996003ed832dc0d5071c5ecb493",
+    "generated/canonical_results_table.tex": "465d6722d137ea06f37b3e82ff0abdb0bd95047334cd66f83c5eb0d54c0a4edf"
+  },
+  "source_edits": 0,
+  "pdf_file": "FI_JEPA_Negative_Result_2026-11-19.pdf",
+  "pdf_sha256": "7ca3f91d2ea5e89e5ff85e20076d83619353814e5493ea304326407255412905",
+  "pages": 5,
+  "visual_review": {
+    "reviewer": "root coordinator",
+    "all_pages_inspected": true,
+    "clipped_content_observed": false,
+    "broken_cross_references_observed": false,
+    "misrendered_equations_observed": false
+  },
+  "log_warnings": [
+    "Underfull \\hbox (badness 10000) in paragraph at lines 73--74",
+    "Underfull \\hbox (badness 10000) in paragraph at lines 73--74",
+    "Underfull \\hbox (badness 10000) in paragraph at lines 104--105"
+  ],
+  "compiler": "This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian) (preloaded format=pdflatex 2026.11.19)  19 NOV 2026 16:07",
+  "compiler_configuration": "Local pdfLaTeX format generated from installed TeX Live2025; no shell escape; embedded Type1 Times/Computer Modern fonts via local map. Sources and user arxivrefined style unchanged.",
+  "reproduce_standard_texlive": "From paper directory: pdflatex -no-shell-escape -interaction=nonstopmode -halt-on-error main.tex (twice)",
+  "scientific_scope": "Existing source compiled only; no research outcome created by typesetting.",
+  "venue_ready": false
+}

@@ -1,0 +1,183 @@
+{
+  "source_commit": "18fec4000e84b28454d6d4435d03d514db8e3efe",
+  "saved_data_arithmetic": {
+    "full": {
+      "probe_regression_mse": {
+        "mean": 0.920145054658254,
+        "sample_sd": 0.07449287757543703
+      },
+      "probe_regression_mae": {
+        "mean": 0.6837381521860758,
+        "sample_sd": 0.04833376926436119
+      },
+      "probe_directional_accuracy": {
+        "mean": 0.25925925925925924,
+        "sample_sd": 0.06415002990995841
+      },
+      "probe_classification_accuracy": {
+        "mean": 0.2345679012345679,
+        "sample_sd": 0.021383343303319473
+      }
+    },
+    "no_ema": {
+      "probe_regression_mse": {
+        "mean": 0.8722219467163086,
+        "sample_sd": 0.03399695925633946
+      },
+      "probe_regression_mae": {
+        "mean": 0.6501829028129578,
+        "sample_sd": 0.032533218362630165
+      },
+      "probe_directional_accuracy": {
+        "mean": 0.25925925925925924,
+        "sample_sd": 0.06415002990995841
+      },
+      "probe_classification_accuracy": {
+        "mean": 0.2345679012345679,
+        "sample_sd": 0.021383343303319473
+      }
+    },
+    "no_financial_regularizers": {
+      "probe_regression_mse": {
+        "mean": 0.9158212343851725,
+        "sample_sd": 0.07122231500485376
+      },
+      "probe_regression_mae": {
+        "mean": 0.6811491449673971,
+        "sample_sd": 0.04577964054980769
+      },
+      "probe_directional_accuracy": {
+        "mean": 0.25925925925925924,
+        "sample_sd": 0.06415002990995841
+      },
+      "probe_classification_accuracy": {
+        "mean": 0.2345679012345679,
+        "sample_sd": 0.021383343303319473
+      }
+    },
+    "no_memory": {
+      "probe_regression_mse": {
+        "mean": 0.8957430322964987,
+        "sample_sd": 0.04422135849540763
+      },
+      "probe_regression_mae": {
+        "mean": 0.6686722238858541,
+        "sample_sd": 0.027982729901092816
+      },
+      "probe_directional_accuracy": {
+        "mean": 0.2716049382716049,
+        "sample_sd": 0.08553337321327789
+      },
+      "probe_classification_accuracy": {
+        "mean": 0.2345679012345679,
+        "sample_sd": 0.021383343303319473
+      }
+    },
+    "no_operator_split": {
+      "probe_regression_mse": {
+        "mean": 0.920145054658254,
+        "sample_sd": 0.07449287757543703
+      },
+      "probe_regression_mae": {
+        "mean": 0.6837381521860758,
+        "sample_sd": 0.04833376926436119
+      },
+      "probe_directional_accuracy": {
+        "mean": 0.25925925925925924,
+        "sample_sd": 0.06415002990995841
+      },
+      "probe_classification_accuracy": {
+        "mean": 0.2345679012345679,
+        "sample_sd": 0.021383343303319473
+      }
+    },
+    "no_uncertainty_heads": {
+      "probe_regression_mse": {
+        "mean": 0.912091871102651,
+        "sample_sd": 0.051924050524785
+      },
+      "probe_regression_mae": {
+        "mean": 0.6822117368380228,
+        "sample_sd": 0.043497643950591226
+      },
+      "probe_directional_accuracy": {
+        "mean": 0.2716049382716049,
+        "sample_sd": 0.08553337321327789
+      },
+      "probe_classification_accuracy": {
+        "mean": 0.2345679012345679,
+        "sample_sd": 0.021383343303319473
+      }
+    },
+    "raw_context_ridge": {
+      "probe_regression_mse": {
+        "mean": 0.44192370772361755,
+        "sample_sd": 0.0
+      },
+      "probe_regression_mae": {
+        "mean": 0.5377671122550964,
+        "sample_sd": 0.0
+      },
+      "probe_directional_accuracy": {
+        "mean": 0.6296296296296297,
+        "sample_sd": 0.0
+      },
+      "probe_classification_accuracy": {
+        "mean": 0.7777777777777778,
+        "sample_sd": 0.0
+      }
+    }
+  },
+  "paired_mse_deltas_by_seed": {
+    "no_ema": [
+      0.015230536460876465,
+      0.026606619358062744,
+      0.10193216800689697
+    ],
+    "no_financial_regularizers": [
+      0.003863692283630371,
+      0.0012493133544921875,
+      0.007858455181121826
+    ],
+    "no_memory": [
+      0.014874160289764404,
+      2.1696090698242188e-05,
+      0.05831021070480347
+    ],
+    "no_operator_split": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "no_uncertainty_heads": [
+      -0.026530206203460693,
+      0.0055814385414123535,
+      0.04510831832885742
+    ],
+    "raw_context_ridge": [
+      0.45258161425590515,
+      0.4199346601963043,
+      0.5621477663516998
+    ]
+  },
+  "seed_order": [
+    7,
+    17,
+    27
+  ],
+  "all_full_vs_raw_metric_directions_support_manuscript": true,
+  "full_and_nonidentifying_control_all_saved_metrics_equal": true,
+  "manuscript_inputs": [
+    "generated/canonical_results_table.tex"
+  ],
+  "manuscript_graphic_inputs": [],
+  "config_sha256": "a1b82ab4df0c3a5c97ebd2660d8c2a20dbc62355f8ad8f4aafa16bb23867dccc",
+  "config_matches_recorded": true,
+  "original_run_source_matches_embedded_source": true,
+  "current_artifact_matches_original_run_receipt": true,
+  "historical_preprint_receipt_artifact_matches_current": false,
+  "historical_preprint_receipt_artifact_sha256": "fa42b42d1ba593dc9bcbb2fa4e3d98fc28715ea210760a0f800ebccd6a7aa493",
+  "historical_discrepancy": "Preserved unchanged. No chain authenticating the different preprint artifact is established by this reporting review. A new PDF build binds current saved bytes, not new scientific outcomes.",
+  "claim_review": "Current manuscript keeps v1 negative, restricts the matched raw-context probe interpretation, describes only three seeds, preserves non-identifying operator row, and uses canonical table alone. Numerical central and component mean directions agree with saved rows; uncertainty removal has mixed per-seed signs. Saved-file consistency is not independent training reproduction, data-provenance authentication, or conference readiness.",
+  "documentation_defect": "paper/README.md points to legacy make_paper_assets.py, which imports Torch, loads model checkpoints and historical one-seed result families. Correct the paper-specific README to the canonical saved-evidence generator and tests."
+}

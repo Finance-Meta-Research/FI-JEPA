@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "FI-JEPA",
-  "updated_utc": "2026-11-08",
+  "updated_utc": "2026-11-19",
   "repository_base_commit": "20a1fc3f533b484e6ed88f7180c38b340378755f",
   "scientific_question": "Does the learned representation improve a fixed GDP-growth Ridge probe over raw context in the bounded macrodata study?",
   "scientific_disposition": "NEGATIVE / BOUNDARY; v1 CLOSED",
@@ -10,12 +10,12 @@
   "protected_evaluation_opened": false,
   "scientific_runs_this_revision": 0,
   "execution_budget": {
-    "scope": "Bounded generated-data regression and existing correctness tests only",
+    "scope": "Saved-evidence reader, eleven integrity tests, deterministic table regeneration and reporting-only PDF build; no scientific execution",
     "paid_compute": false,
     "training_campaigns": 0,
     "protected_runs": 0
   },
-  "current_change": "Render mean and sample SD on two readable lines, wrap the non-identifying label, retain six decimals and all wording; add reporting-only PR build verification.",
+  "current_change": "Verify unchanged canonical saved rows and generated assets; correct the paper-specific README to the canonical reporting commands; add source-bound reporting receipts while preserving the negative v1 result and historical preprint hash discrepancy.",
   "required_session_reads": [
     "FINAL_STATUS_2026-09-30.md",
     "research/PAPER_PROTOCOL_V1.md",
@@ -29,7 +29,8 @@
     "research/verification/checkpoint_structure_20261010/receipt.json",
     "research/verification/checkpoint_structure_20261010/hosted_verification.json",
     "research/ENGINEERING_STACK_INTEGRATION_20261017.json",
-    "research/RETAINED_PAPER_LAYOUT_20261108.json"
+    "research/RETAINED_PAPER_LAYOUT_20261108.json",
+    "research/SAVED_EVIDENCE_REVIEW_20261119.md"
   ],
   "preserved_history_index": [
     "experiments/paper_results.json",
@@ -39,11 +40,13 @@
     "https://github.com/Finance-Meta-Research/FI-JEPA/pull/10",
     "https://github.com/Finance-Meta-Research/FI-JEPA/pull/11",
     "https://github.com/Finance-Meta-Research/FI-JEPA/pull/12",
-    "https://github.com/Finance-Meta-Research/FI-JEPA/pull/13"
+    "https://github.com/Finance-Meta-Research/FI-JEPA/pull/13",
+    "research/SAVED_EVIDENCE_REVIEW_20261119.md",
+    "research/verification/saved_evidence_20261119/verification_receipt.json"
   ],
   "history_index_scope": "Entry points to retained repository history and existing PRs; this is not a claim to have re-audited all historical evidence.",
   "pending_gates": [
-    "Review and integrate the additive saved-evidence layout/build draft after current-head hosted checks.",
+    "Review the additive reporting documentation and source-bound build record before any main integration.",
     "Any outcome-generating successor requires its own hypothesis, data/splits, baselines, source commit, budget and protected evaluation freeze."
   ],
   "history": [
@@ -234,6 +237,29 @@
       "record": "research/RETAINED_PAPER_LAYOUT_20261108.json",
       "status": "Local saved-evidence and PDF checks passed; draft review and hosted verification pending.",
       "scientific_outcomes_created": false
+    },
+    {
+      "date": "2026-11-19",
+      "kind": "saved_evidence_reporting_review",
+      "source_commit": "18fec4000e84b28454d6d4435d03d514db8e3efe",
+      "record": "research/SAVED_EVIDENCE_REVIEW_20261119.md",
+      "status": "Saved-evidence gate, all eleven reader tests and canonical table regeneration passed. Paper-specific README corrected. Unchanged manuscript compiled to five pages; root coordinator visually inspected every page. No new scientific outcome.",
+      "scientific_outcomes_created": false,
+      "previous_state": {
+        "updated_utc": "2026-11-08",
+        "current_phase": "SAVED_EVIDENCE_REPORTING_REVIEW",
+        "current_change": "Render mean and sample SD on two readable lines, wrap the non-identifying label, retain six decimals and all wording; add reporting-only PR build verification.",
+        "execution_budget": {
+          "scope": "Bounded generated-data regression and existing correctness tests only",
+          "paid_compute": false,
+          "training_campaigns": 0,
+          "protected_runs": 0
+        },
+        "pending_gates": [
+          "Review and integrate the additive saved-evidence layout/build draft after current-head hosted checks.",
+          "Any outcome-generating successor requires its own hypothesis, data/splits, baselines, source commit, budget and protected evaluation freeze."
+        ]
+      }
     }
   ],
   "active_development_revision": "20261010-0945-active-prototype-writes",
@@ -416,5 +442,21 @@
       "hosted_ci": "pending",
       "merge": "pending"
     }
-  ]
+  ],
+  "active_reporting_review": {
+    "id": "saved-evidence-20261119",
+    "branch": "research/20261119-saved-evidence-review",
+    "source_commit": "18fec4000e84b28454d6d4435d03d514db8e3efe",
+    "record": "research/SAVED_EVIDENCE_REVIEW_20261119.md",
+    "reader_tests_passed": 11,
+    "canonical_generated_outputs_match": true,
+    "scientific_disposition": "NEGATIVE / BOUNDARY; v1 CLOSED",
+    "scientific_runs": 0,
+    "protected_evaluation_opened": false,
+    "pdf_build": "COMPILED_AND_ROOT_VISUALLY_REVIEWED",
+    "historical_preprint_hash_discrepancy": "PRESERVED",
+    "pdf_build_receipt": "research/verification/saved_evidence_20261119/build_receipt.json",
+    "pdf_sha256": "7ca3f91d2ea5e89e5ff85e20076d83619353814e5493ea304326407255412905",
+    "venue_ready": false
+  }
 }

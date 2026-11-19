@@ -1,0 +1,16 @@
+test_cli_pass_does_not_claim_six_identifying_ablations (test_paper_evidence_gate.PaperEvidenceReaderTests.test_cli_pass_does_not_claim_six_identifying_ablations) ... ok
+test_every_paired_summary_is_recomputed (test_paper_evidence_gate.PaperEvidenceReaderTests.test_every_paired_summary_is_recomputed) ... ok
+test_generator_cannot_overwrite_its_input_or_alias_outputs (test_paper_evidence_gate.PaperEvidenceReaderTests.test_generator_cannot_overwrite_its_input_or_alias_outputs) ... ok
+test_generator_is_seed_order_independent_and_reproduces_retained_assets (test_paper_evidence_gate.PaperEvidenceReaderTests.test_generator_is_seed_order_independent_and_reproduces_retained_assets) ... ok
+test_generator_rejects_symlink_and_hardlink_to_evidence (test_paper_evidence_gate.PaperEvidenceReaderTests.test_generator_rejects_symlink_and_hardlink_to_evidence) ... ok
+test_generator_validates_before_writing_either_output (test_paper_evidence_gate.PaperEvidenceReaderTests.test_generator_validates_before_writing_either_output) ... ok
+test_loader_rejects_malformed_and_ambiguous_json (test_paper_evidence_gate.PaperEvidenceReaderTests.test_loader_rejects_malformed_and_ambiguous_json) ... ok
+test_matrix_and_frozen_protocol_cannot_drift (test_paper_evidence_gate.PaperEvidenceReaderTests.test_matrix_and_frozen_protocol_cannot_drift) ... ok
+test_raw_rows_and_signatures_are_checked (test_paper_evidence_gate.PaperEvidenceReaderTests.test_raw_rows_and_signatures_are_checked) ... ok
+test_required_metrics_are_numeric_finite_and_in_range (test_paper_evidence_gate.PaperEvidenceReaderTests.test_required_metrics_are_numeric_finite_and_in_range) ... ok
+test_retained_artifact_passes_unchanged (test_paper_evidence_gate.PaperEvidenceReaderTests.test_retained_artifact_passes_unchanged) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 3.092s
+
+OK

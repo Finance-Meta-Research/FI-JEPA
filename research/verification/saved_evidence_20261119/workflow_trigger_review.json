@@ -1,0 +1,198 @@
+{
+  "source_commit": "18fec4000e84b28454d6d4435d03d514db8e3efe",
+  "proposed_branch": "research/20261119-saved-evidence-review",
+  "workflows": [
+    {
+      "path": ".github/workflows/ablation-identifiability.yml",
+      "sha256": "5377c4d61d4450d7d6f0c83506c0e7c67928c20f9d59d0dcb171375ff210ce56",
+      "events": {
+        "push": {
+          "branches": [
+            "research/fijepa-paper-evidence-20260909"
+          ]
+        },
+        "pull_request": {
+          "paths": [
+            "configs/benchmark_macro.yaml",
+            "src/fijepa/benchmark.py",
+            "src/fijepa/config.py",
+            "src/fijepa/model.py",
+            "scripts/check_ablation_identifiability.py",
+            "tests/test_paper_protocol.py",
+            ".github/workflows/ablation-identifiability.yml"
+          ]
+        }
+      },
+      "new_branch_push_matches": false
+    },
+    {
+      "path": ".github/workflows/active-prototype-writes.yml",
+      "sha256": "5b4a911742a1fd6cec9a5c67ed627bd201c3583eed658c98092e33eeb2f9f2b2",
+      "events": {
+        "pull_request": {
+          "paths": [
+            "src/fijepa/memory.py",
+            "tests/test_active_prototype_writes.py",
+            "scripts/demo_active_prototype_writes.py",
+            "research/verification/active_prototype_writes_20261010/parent_memory.py",
+            ".github/workflows/active-prototype-writes.yml"
+          ]
+        },
+        "workflow_dispatch": ""
+      },
+      "new_branch_push_matches": false
+    },
+    {
+      "path": ".github/workflows/canonical-paper-suite.yml",
+      "sha256": "2173c686b2db2a54ce9401fda0882f32cbbe0e9529741bd6e9c86f0abbdf25e4",
+      "events": {
+        "push": {
+          "branches": [
+            "research/fijepa-paper-evidence-20260909"
+          ]
+        }
+      },
+      "new_branch_push_matches": false
+    },
+    {
+      "path": ".github/workflows/evaluation-correctness.yml",
+      "sha256": "b092007fe1502ee916e456f98ddd61f24c3383f88bc37b57549c2a284e009aaf",
+      "events": {
+        "pull_request": {
+          "paths": [
+            "src/fijepa/**",
+            "scripts/eval_v2.py",
+            "scripts/train_recorded.py",
+            "tests/**",
+            "RESEARCH_STATE.json",
+            "research/DEVELOPMENT_PAIRED_EVALUATION_20261010.md",
+            "research/DEVELOPMENT_RECORDED_TRAINING_20261010.md",
+            ".github/workflows/evaluation-correctness.yml"
+          ]
+        },
+        "push": {
+          "branches": [
+            "main"
+          ],
+          "paths": [
+            "src/fijepa/**",
+            "scripts/eval_v2.py",
+            "scripts/train_recorded.py",
+            "tests/**",
+            "RESEARCH_STATE.json",
+            "research/DEVELOPMENT_PAIRED_EVALUATION_20261010.md",
+            "research/DEVELOPMENT_RECORDED_TRAINING_20261010.md",
+            ".github/workflows/evaluation-correctness.yml"
+          ]
+        }
+      },
+      "new_branch_push_matches": false
+    },
+    {
+      "path": ".github/workflows/optimizer-correctness.yml",
+      "sha256": "7a59cb18273ddcf8fda4f9cd95f2b17b73b77917ec8c8aaa62a909f2a44bf5d2",
+      "events": {
+        "pull_request": {
+          "paths": [
+            "src/fijepa/trainer.py",
+            "tests/test_gradient_accumulation.py",
+            "tests/test_gradient_failure_atomicity.py",
+            ".github/workflows/optimizer-correctness.yml"
+          ]
+        },
+        "push": {
+          "branches": [
+            "main"
+          ],
+          "paths": [
+            "src/fijepa/trainer.py",
+            "tests/test_gradient_accumulation.py",
+            "tests/test_gradient_failure_atomicity.py",
+            ".github/workflows/optimizer-correctness.yml"
+          ]
+        }
+      },
+      "new_branch_push_matches": false
+    },
+    {
+      "path": ".github/workflows/regenerate-evidence-preprint.yml",
+      "sha256": "79873ae1a8adbaa3be0621e348d60175b422b90e6db26d4ee6f327110ec7727f",
+      "events": {
+        "push": {
+          "branches": [
+            "research/fijepa-paper-evidence-20260909"
+          ]
+        }
+      },
+      "new_branch_push_matches": false
+    },
+    {
+      "path": ".github/workflows/retained-paper-build.yml",
+      "sha256": "ebc018962f7ff64f43d0ba350c059d710ac08c9c7d6fdb62e21028b38cff1a28",
+      "events": {
+        "pull_request": {
+          "branches": [
+            "main"
+          ],
+          "paths": [
+            "paper/**",
+            "experiments/paper_results.json",
+            "scripts/check_paper_evidence_gate.py",
+            "scripts/make_canonical_paper_assets.py",
+            "tests/test_paper_evidence_gate.py",
+            ".github/workflows/retained-paper-build.yml"
+          ]
+        },
+        "push": {
+          "branches": [
+            "main"
+          ],
+          "paths": [
+            "paper/**",
+            "experiments/paper_results.json",
+            "scripts/check_paper_evidence_gate.py",
+            "scripts/make_canonical_paper_assets.py",
+            "tests/test_paper_evidence_gate.py",
+            ".github/workflows/retained-paper-build.yml"
+          ]
+        }
+      },
+      "new_branch_push_matches": false
+    },
+    {
+      "path": ".github/workflows/temporal-integrity.yml",
+      "sha256": "5f872bfbcf395794352c09ed12c12efc89637bb475e78a54f8499c570e437e6e",
+      "events": {
+        "pull_request": {
+          "paths": [
+            "src/fijepa/data.py",
+            "tests/test_temporal_integrity.py",
+            "tests/test_panel_calendar_integrity.py",
+            "tests/test_normalizer_integrity.py",
+            ".github/workflows/temporal-integrity.yml"
+          ]
+        },
+        "push": {
+          "branches": [
+            "main"
+          ],
+          "paths": [
+            "src/fijepa/data.py",
+            "tests/test_temporal_integrity.py",
+            "tests/test_panel_calendar_integrity.py",
+            "tests/test_normalizer_integrity.py",
+            ".github/workflows/temporal-integrity.yml"
+          ]
+        }
+      },
+      "new_branch_push_matches": false
+    }
+  ],
+  "conclusion": "No declared workflow triggers on this isolated branch push. No pull request, tag or workflow dispatch is created. The real-data canonical runner remains restricted to its separate frozen branch.",
+  "remote_prewrite_observation": {
+    "main_sha": "18fec4000e84b28454d6d4435d03d514db8e3efe",
+    "open_pull_requests": 0,
+    "new_branch_exists": false
+  },
+  "limitations": "Review covers workflows in the exact repository source. No external deployment or training endpoint was invoked."
+}

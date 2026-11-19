@@ -1,0 +1,10 @@
+{
+  "pdf_sha256": "7ca3f91d2ea5e89e5ff85e20076d83619353814e5493ea304326407255412905",
+  "pages": 5,
+  "font_count": 11,
+  "fonts_embedded": "All eleven fonts show emb=yes in retained pdffonts output.",
+  "source_sha256_match": true,
+  "visual_review": "Performed by root coordinator as recorded in build_receipt.json; not independently repeated by this child.",
+  "saved_scientific_artifact_sha256": "525fe5f141bba765b3346c1aca3b327303703e5f98142b0f25d664211e10f7c8",
+  "initial_check_note": "An initial additional font-list assertion indexed the encoding column instead of emb and raised AssertionError. The retained listing was inspected; the corrected assertion checks the emb field (fifth token from the right), and all eleven embedded-font entries pass. No PDF or source changed."
+}
