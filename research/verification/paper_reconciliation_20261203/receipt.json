@@ -1,0 +1,274 @@
+{
+  "schema": "fijepa.saved-paper-reconciliation.v1",
+  "date": "2026-12-03",
+  "source_commit": "18fec4000e84b28454d6d4435d03d514db8e3efe",
+  "source_selection": {
+    "files": 29,
+    "git_blob_verification": "PASS for all selected input bytes before reporting metadata edits",
+    "scope": "Reporting source and required records only; not a complete repository checkout or model reproduction"
+  },
+  "prior_integration": {
+    "pull_request": 17,
+    "url": "https://github.com/Finance-Meta-Research/FI-JEPA/pull/17",
+    "merged_at": "2026-11-14T13:52:29Z",
+    "merge_commit": "18fec4000e84b28454d6d4435d03d514db8e3efe",
+    "reviewed_head": "c4c0f6014001c7c22d0e628fb082f9ffc4eba2d6",
+    "workflows_rechecked": [
+      {
+        "id": 42456743678,
+        "name": "Retained FI-JEPA paper build",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 42456743633,
+        "name": "Evaluation correctness",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "verification": {
+    "saved_evidence_gate": "PASS",
+    "reader_tests": {
+      "command": "python -m unittest discover -s tests -p test_paper_evidence_gate.py -v",
+      "passed": 11,
+      "seconds": 1.852
+    },
+    "deterministic_generated_assets": "Both generated assets retain their exact current-source Git blobs",
+    "original_sources_after_build": "29/29 unchanged",
+    "model_tests": "Not rerun; no runtime or model changes"
+  },
+  "environment": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "build": {
+    "first_attempt": [
+      {
+        "command": [
+          "python",
+          "scripts/make_canonical_paper_assets.py"
+        ],
+        "cwd": ".",
+        "exit_code": 0,
+        "wall_seconds": 0.15652257799956715,
+        "log": "build_step_1.log"
+      },
+      {
+        "command": [
+          "pdflatex",
+          "-interaction=nonstopmode",
+          "-halt-on-error",
+          "-file-line-error",
+          "main.tex"
+        ],
+        "cwd": "paper",
+        "exit_code": 1,
+        "wall_seconds": 0.13213708800140012,
+        "log": "build_step_2.log"
+      }
+    ],
+    "first_failure": "System pdflatex cannot find pdflatex.fmt; no successful PDF claimed for that attempt",
+    "successful_command": "tectonic main.tex --keep-logs --keep-intermediates",
+    "working_directory": "paper",
+    "engine": "Tectonic 0.17.0; XeTeX; xdvipdfmx",
+    "exit_code": 0,
+    "pages": 5,
+    "bytes": 64072,
+    "pdf_sha256": "0a2530d47d772457f7eae24c87f36595f8925633dce3f6539da42b1cd9bc8df3",
+    "log_sha256": "e95f348425021023740287285df5a225c2fa70a1445460eb92d6f1abaefdcf39",
+    "overfull_boxes": 0,
+    "undefined_references_or_citations": false,
+    "duplicate_destinations": false,
+    "underfull_box_warnings": 4,
+    "visual_inspection": "All five rendered pages inspected, including the complete results table. No clipped text, overlapping table values or missing glyphs observed.",
+    "historical_pdf_byte_identity_claimed": false,
+    "pdf_delivery": "Private user review only; regenerated manuscript/PDF is not included in this metadata PR",
+    "retained_logs": [
+      {
+        "path": "build_step_1.log",
+        "sha256": "e226a6c7a156347f9a25301aa06fcea67cce23636439b840bc7787b3159dbc82",
+        "bytes": 89
+      },
+      {
+        "path": "build_step_2.log",
+        "sha256": "bcea1f5df529e1e811176d6db7bb738887e09140ba77b662af89a86942d47bfa",
+        "bytes": 666
+      },
+      {
+        "path": "tectonic_build.log",
+        "sha256": "e95f348425021023740287285df5a225c2fa70a1445460eb92d6f1abaefdcf39",
+        "bytes": 16681
+      }
+    ],
+    "font_substitutions": [
+      "TU/ptm/m/n -> TU/lmr/m/n",
+      "TU/ptm/m/sc -> TU/ptm/m/n",
+      "TU/ptm/b/n -> TU/ptm/m/n",
+      "TU/ptm/b/sc -> TU/ptm/b/n"
+    ],
+    "typography_limitation": "The Tectonic/XeTeX build substitutes unavailable Times font shapes with defaults. The five-page review copy is readable but is not claimed typographically identical to the earlier pdfLaTeX artifact; all original source bytes are unchanged."
+  },
+  "legacy_receipt_comparison": {
+    "canonical_artifact_sha256": "525fe5f141bba765b3346c1aca3b327303703e5f98142b0f25d664211e10f7c8",
+    "run_receipt_matches": true,
+    "old_preprint_receipt_matches": false,
+    "old_preprint_artifact_sha256": "fa42b42d1ba593dc9bcbb2fa4e3d98fc28715ea210760a0f800ebccd6a7aa493",
+    "disposition": "Original discrepancy remains historical and unresolved. This receipt binds the current saved artifact and current unchanged paper source; it does not retroactively authenticate the old preprint receipt."
+  },
+  "input_identities": {
+    "README.md": {
+      "git_blob": "eff68650bad925cfd0f184bf350c1a88debe38c7",
+      "sha256": "49696331ebb7f402ba1f125de2ed99e074f981135d0164514f42977cd4a421eb"
+    },
+    "AGENTS.md": {
+      "git_blob": "ee21ea527e0a5866e28f3158eb8f20957b6dc004",
+      "sha256": "7ff9f47bae06bcda668119a6226981a46f7c23ff23e7c342860d96927dcc9ad2"
+    },
+    "RESEARCH_STATE.json": {
+      "git_blob": "07e62a0008c52c91d37e7e90a60991474a8f7d1b",
+      "sha256": "dfaa3b35df84ed6a33ca0f3b50ed0afd19fe9f2884a3852593c2daeeb3144b5f"
+    },
+    "scripts/check_paper_evidence_gate.py": {
+      "git_blob": "8e681c0043898f8cdce10a581ec080a8d46c0dc1",
+      "sha256": "07c1bce8c5c66cfccdecf0809c5659970314893ae9d388166b49502d0aa0457e"
+    },
+    "scripts/make_canonical_paper_assets.py": {
+      "git_blob": "2817fb02ac4b500c28508c07db8e6736d0d1c6e8",
+      "sha256": "81dbef7660f10be9057ba653cd481672bf9bcd7b079f292f88aa400929639723"
+    },
+    "tests/test_paper_evidence_gate.py": {
+      "git_blob": "d4ecc1386bab13b79df5804d8bf2164f46fd583f",
+      "sha256": "aa5622d06805034b6f43928dbea6d1fbcee80f77b6d8605c6ac820b5f78c6a5b"
+    },
+    "paper/main.tex": {
+      "git_blob": "9ee072c11dcc2ee797535ab4b36ed34183be865d",
+      "sha256": "c4738a88025f54bebdcb0d7764aa5ada660987edee422789cbe88559352ee1ce"
+    },
+    "paper/arxivrefined.sty": {
+      "git_blob": "4aea100acf0788e9e74c8ca85661b114715fc052",
+      "sha256": "29c00a3c3089d48542a00bf144f1475981e63996003ed832dc0d5071c5ecb493"
+    },
+    "paper/generated/canonical_results_summary.md": {
+      "git_blob": "423319d64b729b5bd0492e6e641ff7ef41b64f68",
+      "sha256": "6d4d3dc41af182b747d59458e8a47f83b90dd6e3573a01483f1ffc70938e5d8b"
+    },
+    "paper/generated/canonical_results_table.tex": {
+      "git_blob": "d338d2696c6c2a7461abf268c63a0e921159c55a",
+      "sha256": "465d6722d137ea06f37b3e82ff0abdb0bd95047334cd66f83c5eb0d54c0a4edf"
+    },
+    "experiments/paper_results.json": {
+      "git_blob": "b48c01e794796e63588a74903e04eabbbcee44e8",
+      "sha256": "525fe5f141bba765b3346c1aca3b327303703e5f98142b0f25d664211e10f7c8"
+    },
+    "experiments/PAPER_RUN_RECEIPT.txt": {
+      "git_blob": "b675dd13d4fef2d86e490cb40cd040b1efabb14c",
+      "sha256": "a38409b6b5768da87322c941b6cff110687f54aa17c0ebe638f87744191c2d95"
+    },
+    "paper/PREPRINT_RECEIPT.txt": {
+      "git_blob": "2a8a7e5fe8d3c585a570ecbab59a3240ff1af46d",
+      "sha256": "72299ff8de159678ef6346599d8a8233157b85e15189503f77ad0ef06ebff559"
+    },
+    "audit/FIJEPA_V1_READER_CLOSEOUT.md": {
+      "git_blob": "a612fcdaa53b35aeae98cd1e115796c8a33b38fa",
+      "sha256": "3a8bee1cbc9b8d373128691e1a85369681dbec5c89748cf76b8d318005d84fe6"
+    },
+    ".github/workflows/retained-paper-build.yml": {
+      "git_blob": "6c40f7d16edce659b87bf06c81a14d8e6f481212",
+      "sha256": "ebc018962f7ff64f43d0ba350c059d710ac08c9c7d6fdb62e21028b38cff1a28"
+    },
+    "PAPER_EVIDENCE_GATE.md": {
+      "git_blob": "ba25fb0d0d4a232b0ea83196f520e17ca6c8600e",
+      "sha256": "d0365016789d8e2c6b30314f8d3c314e4838afca6ac59dc1ddc7da9811eb8906"
+    },
+    "FINAL_STATUS_2026-09-30.md": {
+      "git_blob": "e6f69e64f6fa8d28dd58fce21d4992b651ea5c49",
+      "sha256": "d9c8c56cac60e7bf74758b2d7c8bf25c6e32cc666aa3260eae3a959c783e806b"
+    },
+    "research/PAPER_PROTOCOL_V1.md": {
+      "git_blob": "0408c2e20115ab132ec3a8a97595ac94272dedb0",
+      "sha256": "23446b8de093096dc8f60a48d1d341894e741db061dcd6b1112b3474d4d52df7"
+    },
+    "audit/FIJEPA_V1_POSTRUN_VALIDITY_AUDIT.md": {
+      "git_blob": "6c384bcb418e6aff1215c0597d2670fd7cea41ae",
+      "sha256": "3d4df92182f5fc17e0bcc560de7fa8defe38e4a5fa3703d919a50179dc8bd63f"
+    },
+    "research/DEVELOPMENT_GRADIENT_ACCUMULATION_20261010.md": {
+      "git_blob": "7b90fdec1e4dc343d5ce09054b2f14d2b79d9b4b",
+      "sha256": "97541c6ce85b85348cf807c8b8d470fc63de4c2b7f9700b68373f2040041aacb"
+    },
+    "research/ENGINEERING_NUMERICAL_INTEGRITY_20261010.json": {
+      "git_blob": "2df7d9abc626e599d36692b277a4c162570fe739",
+      "sha256": "41177059cc308a9f9e22e45ec8950d96c20c56408919caffcbde652c421c0092"
+    },
+    "research/DEVELOPMENT_PAIRED_EVALUATION_20261010.md": {
+      "git_blob": "ab46c7aba5f9b45339a342a5d64f250b7851a0ab",
+      "sha256": "408bac8edaf0ef75158bcfeb27bbba5951c8a9f905a336e059e5094e3e1a9357"
+    },
+    "research/DEVELOPMENT_ACTIVE_PROTOTYPE_WRITES_20261010.md": {
+      "git_blob": "39ffc37e84ac546615e247d5d079ea14d06c747c",
+      "sha256": "ace354cd3571849ee79ab9853a0407289f26faeec158db7a4f531c3cf7925170"
+    },
+    "docs/development/active-prototype-writes-20261010.md": {
+      "git_blob": "deb59686e4fe304356aca429fee33fca5b796020",
+      "sha256": "c17a5194c07e34598e9d7bca72c3f1dac76c2d2793855614426b1e295ad34f47"
+    },
+    "research/DEVELOPMENT_CHECKPOINT_STRUCTURE_20261010.md": {
+      "git_blob": "9ce230782f24b2738d3ec91752f331a16700475d",
+      "sha256": "bdfeda49d739efcb1fd17e8d1c6c42a6cd034cc3ee5752a5d2811ce60e566c90"
+    },
+    "research/verification/checkpoint_structure_20261010/receipt.json": {
+      "git_blob": "8da32a7a9a7bf43caf43a40bb8b5c183a13d3554",
+      "sha256": "18bb320a8afbba0123e6574aa2d3277e437590ac22e326b549bcc0f1f528b74c"
+    },
+    "research/verification/checkpoint_structure_20261010/hosted_verification.json": {
+      "git_blob": "a301344f58268cb048f8535e55725c1d782d9410",
+      "sha256": "10c329716ce57f938ab2fe01fa9e976ae7c77994feaf9f51558878f90ef51fca"
+    },
+    "research/ENGINEERING_STACK_INTEGRATION_20261017.json": {
+      "git_blob": "dd4df7f595145d812461725ee9d97e9b23260044",
+      "sha256": "2e603f91a2761a575eeb7c8104054d88221c000944fa09a0af645ab077c463cc"
+    },
+    "research/RETAINED_PAPER_LAYOUT_20261108.json": {
+      "git_blob": "6e70e50d9cf343f7da66515036fb920c777e0886",
+      "sha256": "b60b265260edb4beeff28ac0cd016bd6977e0cf3858fef26c0c29e3cc6f3d663"
+    }
+  },
+  "preserved_prior_current_state": {
+    "updated_utc": "2026-11-08",
+    "current_phase": "SAVED_EVIDENCE_REPORTING_REVIEW",
+    "current_change": "Render mean and sample SD on two readable lines, wrap the non-identifying label, retain six decimals and all wording; add reporting-only PR build verification.",
+    "pending_gates": [
+      "Review and integrate the additive saved-evidence layout/build draft after current-head hosted checks.",
+      "Any outcome-generating successor requires its own hypothesis, data/splits, baselines, source commit, budget and protected evaluation freeze."
+    ],
+    "active_session": {
+      "id": "20261108-saved-evidence-reporting",
+      "parent_commit": "b996820307885aee324e0eb53ccab01be21e3029",
+      "status": "LOCAL_VERIFICATION_PASSED_DRAFT_PENDING",
+      "record": "research/RETAINED_PAPER_LAYOUT_20261108.json",
+      "scientific_runs": 0,
+      "paid_compute": false,
+      "protected_evaluation_opened": false,
+      "previous_session_preserved_in": "research/RETAINED_PAPER_LAYOUT_20261108.json"
+    }
+  },
+  "scope": {
+    "scientific_disposition": "NEGATIVE / BOUNDARY; v1 CLOSED",
+    "training_runs": 0,
+    "checkpoint_evaluations": 0,
+    "protected_outcomes_opened": 0,
+    "scientific_results_changed": false,
+    "manuscript_text_changed": false,
+    "paper_submission": false,
+    "paid_compute": false
+  },
+  "remaining": [
+    "Author and independent methodological review and any publication/venue/license decisions remain separate.",
+    "Historical preprint receipt mismatch is preserved, not backfilled.",
+    "Any outcome-generating successor requires its own hypothesis, data/splits, baselines, source identity, finite budget and pre-outcome evaluation protocol."
+  ],
+  "integration_tracking": "Repository integration is tracked by the pull request; these content-level records do not label the completed paper layout repair or this verified build as permanently pending."
+}
