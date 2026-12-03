@@ -261,7 +261,7 @@
   "remaining": [
     "Author and independent methodological review and any publication/venue/license decisions remain separate.",
     "Historical preprint receipt mismatch is preserved, not backfilled.",
-    "Any outcome-generating successor requires its own hypothesis, data/splits, baselines, source identity, finite budget and pre-outcome evaluation protocol.",
-    "Review/integrate this reporting-status reconciliation separately from the already merged layout repair."
-  ]
+    "Any outcome-generating successor requires its own hypothesis, data/splits, baselines, source identity, finite budget and pre-outcome evaluation protocol."
+  ],
+  "integration_tracking": "Repository integration is tracked by the pull request; these content-level records do not label the completed paper layout repair or this verified build as permanently pending."
 }

@@ -46,8 +46,7 @@
   "pending_gates": [
     "Author and independent methodological review and any publication/venue/license decisions remain separate.",
     "Historical preprint receipt mismatch is preserved, not backfilled.",
-    "Any outcome-generating successor requires its own hypothesis, data/splits, baselines, source identity, finite budget and pre-outcome evaluation protocol.",
-    "Review/integrate this reporting-status reconciliation separately from the already merged layout repair."
+    "Any outcome-generating successor requires its own hypothesis, data/splits, baselines, source identity, finite budget and pre-outcome evaluation protocol."
   ],
   "history": [
     {
@@ -410,7 +409,7 @@
   "active_session": {
     "id": "20261203-saved-paper-reconciliation",
     "parent_commit": "18fec4000e84b28454d6d4435d03d514db8e3efe",
-    "status": "VERIFIED_REPORTING_METADATA_REVIEW",
+    "status": "VERIFIED_REPORTING_METADATA",
     "record": "research/verification/paper_reconciliation_20261203/receipt.json",
     "scientific_runs": 0,
     "paid_compute": false,
