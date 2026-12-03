@@ -102,7 +102,14 @@
         "sha256": "e95f348425021023740287285df5a225c2fa70a1445460eb92d6f1abaefdcf39",
         "bytes": 16681
       }
-    ]
+    ],
+    "font_substitutions": [
+      "TU/ptm/m/n -> TU/lmr/m/n",
+      "TU/ptm/m/sc -> TU/ptm/m/n",
+      "TU/ptm/b/n -> TU/ptm/m/n",
+      "TU/ptm/b/sc -> TU/ptm/b/n"
+    ],
+    "typography_limitation": "The Tectonic/XeTeX build substitutes unavailable Times font shapes with defaults. The five-page review copy is readable but is not claimed typographically identical to the earlier pdfLaTeX artifact; all original source bytes are unchanged."
   },
   "legacy_receipt_comparison": {
     "canonical_artifact_sha256": "525fe5f141bba765b3346c1aca3b327303703e5f98142b0f25d664211e10f7c8",
