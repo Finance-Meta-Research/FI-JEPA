@@ -1,24 +1,18 @@
 # FI-JEPA
 
-Financial-Informed Joint Embedding Predictive Architecture: a Python/PyTorch implementation for learning latent representations of multivariate macroeconomic time series.
+A joint-embedding predictive model for macroeconomic time series. The main experiment compared learned representations with a straightforward raw-context Ridge baseline; the baseline performed better.
 
-## Quick start
+## Check the results
 
-Inspect the retained evidence without training. In a Python environment with NumPy installed:
+With NumPy installed:
 
 ```bash
 python scripts/check_paper_evidence_gate.py
 python -m unittest discover -s tests -p 'test_paper_evidence_gate.py' -v
 ```
 
-For model development, install with `python -m pip install -e '.[dev]'`.
+For development, use `python -m pip install -e '.[dev]'`.
 
-## Explore the code
+[Model](src/fijepa/model.py) · [Data](src/fijepa/data.py) · [Training](src/fijepa/trainer.py) · [Evaluation](src/fijepa/evaluation.py)
 
-- [Model and latent representations](src/fijepa/model.py)
-- [Data processing](src/fijepa/data.py)
-- [Training](src/fijepa/trainer.py)
-- [Evaluation](src/fijepa/evaluation.py)
-- [Source history and computational guide](COMPUTATIONAL_GUIDE.md)
-
-**Status:** The closed v1 study has a negative/boundary result; it establishes neither trading profitability nor general predictive advantage. [Research status](FINAL_STATUS_2026-09-30.md) · [Full project reference](PROJECT_REFERENCE.md)
+[Results](FINAL_STATUS_2026-09-30.md) · [Development history](COMPUTATIONAL_GUIDE.md) · [Detailed documentation](PROJECT_REFERENCE.md)
