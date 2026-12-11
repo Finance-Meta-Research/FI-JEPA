@@ -1,5 +1,7 @@
 # FI-JEPA
 
+[Computational overview and recorded source provenance](COMPUTATIONAL_GUIDE.md)
+
 Financial-Informed Joint Embedding Predictive Architecture.
 
 ## Research status: NEGATIVE / BOUNDARY (v1 closed)
