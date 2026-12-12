@@ -6,6 +6,12 @@ Across three paired seeds, the raw-history baseline performed better. The learne
 
 [Results table](paper/generated/canonical_results_summary.md) · [Study limitations](FINAL_STATUS_2026-09-30.md) · [Saved results](experiments/paper_results.json)
 
+## How the model handles multiple horizons
+
+[The target encoder](src/fijepa/model.py#L185-L206) receives a tensor with batch, forecast horizon, time and variable axes. It folds the first two axes into one batch, encodes every future window, then restores the horizon axis. For example, 8 series and 3 horizons make 24 windows. Keeping the horizons separate in the output lets each prediction match its intended future.
+
+For a smaller, independent example of the moving target encoder, try the [synthetic oscillator notebook](https://colab.research.google.com/github/build-the-future-11/Kyrlov-JEPA/blob/8013b62803f77e9afda501bdbb4e7f0a22473c84/labs/01_temporal.ipynb). The macroeconomic results above come from the original study.
+
 ## Verify the reported numbers
 
 The [checker](scripts/check_paper_evidence_gate.py) uses NumPy to recompute summaries from the saved rows. It runs without training the model. From the repository root, run
