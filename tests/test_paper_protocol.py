@@ -64,3 +64,37 @@ def test_legacy_deterministic_alias_is_not_a_distinct_ablation():
     assert effective_signature(apply_ablation(cfg, "deterministic")) == effective_signature(
         apply_ablation(cfg, "no_uncertainty_heads")
     )
+
+
+def test_macro_v1_operator_alias_preserves_outputs_and_gradients():
+    """Guard the v1 interpretation against numerical use of a stage label."""
+    import torch
+    from fijepa.model import FIJEPA
+
+    cfg = load_config("configs/benchmark_macro.yaml")
+    alias = apply_ablation(cfg, "no_operator_split")
+
+    def evaluate(config, x, seed):
+        torch.random.default_generator.manual_seed(seed)
+        model = FIJEPA(input_dim=x.shape[-1], config=config.model).eval()
+        output = model(x)
+        assert len(output["stages"]) == 1
+        heads = ("return_head", "vol_head", "liq_head")
+        sum(output[key].sum() for key in heads).backward()
+        tensors = {k: v.detach() for k, v in output.items() if torch.is_tensor(v)}
+        gradients = {k: p.grad for k, p in model.named_parameters() if p.grad is not None}
+        assert "latent" in tensors and gradients
+        return tensors, gradients
+
+    # Keep CPU RNG state local. No dataset, optimizer, or held-out observations.
+    with torch.random.fork_rng(devices=[]):
+        for seed in range(10):
+            generator = torch.Generator().manual_seed(seed)
+            x = torch.randn(8, cfg.data.context_length, 5, generator=generator)
+            full = evaluate(cfg, x, seed + 77)
+            control = evaluate(alias, x, seed + 77)
+            for left, right in zip(full, control):
+                assert left.keys() == right.keys()
+                for key, value in left.items():
+                    assert torch.isfinite(value).all(), (seed, key)
+                    assert torch.equal(value, right[key]), (seed, key)
